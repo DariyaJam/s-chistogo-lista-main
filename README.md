@@ -4,3 +4,5 @@
 Реализована семантическая структура и корректное отображение на мобильном разрешении экрана.
 
 Стек: HTML, CSS, Flexbox
+
+Проект опубликованный на gh-pages: https://dariyajam.github.io/s-chistogo-lista-main/
